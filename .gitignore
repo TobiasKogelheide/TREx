@@ -1,0 +1,45 @@
+# Build output
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+*.pdb
+*.dll
+*.xll
+*.dna
+*.nupkg
+
+# Local release packages and staging folders
+dist/
+release/
+*.zip
+
+# T-REx runtime/project folders that may be created locally
+cache/
+data/
+output/
+plots/
+**/cache/
+**/output/
+**/plots/
+start_trex_bridge.cmd
+plot_*.png
+
+# R session state
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+
+# Office temporary files
+~$*
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
