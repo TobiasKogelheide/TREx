@@ -2,6 +2,8 @@
 
 T-REx is a Windows Excel add-in that connects Excel to a local R session. It lets you run R from worksheets, send data between Excel and R, create plots, run  scripts, and inspect the shared R environment from inside Excel.
 
+![T-REx add-in ribbon and panes in Excel](docs/assets/trex_example.png)
+
 ## Main features
 
 - Use R from Excel like an RStudio-style workspace: console, environment pane, helper pane, history, and plot support.
