@@ -13,7 +13,7 @@ T-REx is a Windows Excel add-in that connects Excel to a local R session. It let
 
 ## Download
 
-Download the latest Windows 64-bit package from the repository's **Releases** page:
+Download the latest Windows 64-bit package from the repository's **Releases** page: [TREx-AddIn-v0.1.0-win-x64.zip](../../releases/latest/download/TREx-AddIn-v0.1.0-win-x64.zip)
 
 ```text
 Releases -> Assets -> TREx-AddIn-v0.1.0-win-x64.zip
